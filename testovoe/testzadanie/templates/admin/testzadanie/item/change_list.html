@@ -1,0 +1,7 @@
+{% extends "admin/change_list.html" %}
+{% block extrahead %}
+    {{ block.super }}
+    <script>
+        window.USER_ID = {{ request.user.id|default:'null' }};
+    </script>
+{% endblock %}
